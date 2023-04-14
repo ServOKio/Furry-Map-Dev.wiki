@@ -3,6 +3,33 @@ Here we will talk about how the event system works
 
 
 ## Event stages
+```json
+{
+  "type": 3,
+  "stage": 0,
+  "time": {
+    "start": "2023-04-14T10:57:53.476Z",
+    "end": "Fri Apr 14 2023 13:57:53 GMT+0300 (Москва, стандартное время)1"
+  },
+  "meta": {
+    "min_age": 13,
+    "money_required": {
+      "fixed": false,
+      "amount": 1000
+    }
+  },
+  "location": {
+    "title": "Cafe \"Chocolate\"",
+    "geo": {
+      "lat": 123,
+      "lng": 123,
+      "radius": 5
+    }
+  },
+  "title": "Going to a cafe",
+  "description": "Maybe a trip to a local pizzeria - why not lol"
+}
+```
 Event types
 
 | Event ID | Title | Description |
