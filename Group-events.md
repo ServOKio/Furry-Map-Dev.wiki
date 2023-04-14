@@ -16,7 +16,33 @@ Event states:
 |---------|---|---|
 | 0 | Non active event | This is a standard event. It has not happened yet and is not in progress |
 | 1 | In process       | At the moment the event is happening and it is possible to change it     |
-| 2 | Past event       | The event has already passed                                             |
+| 2 | Past event       | The event has already passed           
+
+### Meta
+```json
+{
+    "meta": {
+        "min_age": 13,
+        "money_required": {
+            "required": true,
+            "fixed": false,
+            "amount": 1000
+        }
+    }
+}
+```
+
+| key            | type | Title               | Description |
+|----------------|------|---------------------|-------------|
+| min_age        | Int  | Minimum age         | Minimum age to participate in this event |
+| money          | Int  | Money is required   | At the moment the event is happening and it is possible to change it     |
+
+about `money`
+| key            | type    | Title                          | Description |
+|----------------|---------|--------------------------------|-------------|
+| required       | boolean | Money is required in the event | Participants should take the money with them or not |
+| fixed          | boolean | Is fixed amount of money       | For example, if you go to the cinema and you know that the ticket costs exactly $ 4 and that's how much money the participants should have with them |
+| amount         | Int     | Amount of money                | If the price is not exactly known, the minimum estimated amount of money that participants should take with them is indicated |
 
 Example:
 
@@ -80,7 +106,12 @@ Example:
             "end": "Fri Apr 14 2023 01:27:19 GMT+0300 (Москва, стандартное время)1"
           },
           "meta": {
-            "min_age": 13
+            "min_age": 13,
+             "money_required": {
+               "required": true,
+               "fixed": false,
+               "amount": 30
+            } 
           },
           "title": "Going to a cafe",
           "description": "Maybe a trip to a local pizzeria - why not lol"
