@@ -1,6 +1,8 @@
 # Group events and stages
 Here we will talk about how the event system works
 
+
+## Event stages
 Event types
 
 | Event ID | Title | Description |
