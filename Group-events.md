@@ -44,6 +44,26 @@ about `money`
 | fixed          | boolean | Is fixed amount of money       | For example, if you go to the cinema and you know that the ticket costs exactly $ 4 and that's how much money the participants should have with them |
 | amount         | Int     | Amount of money                | If the price is not exactly known, the minimum estimated amount of money that participants should take with them is indicated |
 
+### Location
+```json
+{
+  "location": {
+    "title": "Railway station",
+    "geo": {
+      "lat": 123,
+      "lng": 123,
+      "radius": 5
+    }
+  }
+}
+```
+
+| key            | type  | Title               | Description |
+|----------------|-------|---------------------|-------------|
+| lat            | float | x                   | late |
+| lng            | float | y                   | late |
+| radius         | int   | Event radius        | The radius of the event in which the participants are located. It also helps the system to determine if everyone is in place |
+
 Example:
 
 ```json
@@ -63,11 +83,19 @@ Example:
           "type": 1,
           "stage": 2,
           "time": {
-            "start": "2023-04-13T22:27:19.950Z",
-            "end": "Fri Apr 14 2023 01:27:19 GMT+0300 (Москва, стандартное время)1"
+            "start": "2023-04-14T10:52:04.080Z",
+            "end": "Fri Apr 14 2023 13:52:04 GMT+0300 (Москва, стандартное время)1"
           },
           "meta": {
             "min_age": 13
+          },
+          "location": {
+            "title": "Railway station",
+            "geo": {
+              "lat": 123,
+              "lng": 123,
+              "radius": 5
+            }
           },
           "title": "Meeting of participants from other cities",
           "description": "At this stage, we meet the participants of the event from other cities and expect them"
@@ -76,11 +104,19 @@ Example:
           "type": 2,
           "stage": 2,
           "time": {
-            "start": "2023-04-13T22:27:19.950Z",
-            "end": "Fri Apr 14 2023 01:27:19 GMT+0300 (Москва, стандартное время)1"
+            "start": "2023-04-14T10:52:04.080Z",
+            "end": "Fri Apr 14 2023 13:52:04 GMT+0300 (Москва, стандартное время)1"
           },
           "meta": {
             "min_age": 13
+          },
+          "location": {
+            "title": "Main fountain of city",
+            "geo": {
+              "lat": 123,
+              "lng": 123,
+              "radius": 6
+            }
           },
           "title": "Let's go to the center !",
           "description": "Getting to know each other"
@@ -89,11 +125,19 @@ Example:
           "type": 0,
           "stage": 1,
           "time": {
-            "start": "2023-04-13T22:27:19.950Z",
-            "end": "Fri Apr 14 2023 01:27:19 GMT+0300 (Москва, стандартное время)1"
+            "start": "2023-04-14T10:52:04.080Z",
+            "end": "Fri Apr 14 2023 13:52:04 GMT+0300 (Москва, стандартное время)1"
           },
           "meta": {
             "min_age": 13
+          },
+          "location": {
+            "title": "City Park / glade",
+            "geo": {
+              "lat": 123,
+              "lng": 123,
+              "radius": 6
+            }
           },
           "title": "Going to the park",
           "description": "Games, discussion of all sorts of things and a photo shoot"
@@ -102,16 +146,23 @@ Example:
           "type": 3,
           "stage": 0,
           "time": {
-            "start": "2023-04-13T22:27:19.950Z",
-            "end": "Fri Apr 14 2023 01:27:19 GMT+0300 (Москва, стандартное время)1"
+            "start": "2023-04-14T10:52:04.080Z",
+            "end": "Fri Apr 14 2023 13:52:04 GMT+0300 (Москва, стандартное время)1"
           },
           "meta": {
             "min_age": 13,
-             "money_required": {
-               "required": true,
-               "fixed": false,
-               "amount": 30
-            } 
+            "money_required": {
+              "fixed": false,
+              "amount": 1000
+            }
+          },
+          "location": {
+            "title": "Cafe \"Chocolate\"",
+            "geo": {
+              "lat": 123,
+              "lng": 123,
+              "radius": 5
+            }
           },
           "title": "Going to a cafe",
           "description": "Maybe a trip to a local pizzeria - why not lol"
@@ -120,11 +171,19 @@ Example:
           "type": 0,
           "stage": 0,
           "time": {
-            "start": "2023-04-13T22:27:19.950Z",
-            "end": "Fri Apr 14 2023 01:27:19 GMT+0300 (Москва, стандартное время)1"
+            "start": "2023-04-14T10:52:04.080Z",
+            "end": "Fri Apr 14 2023 13:52:04 GMT+0300 (Москва, стандартное время)1"
           },
           "meta": {
             "min_age": 13
+          },
+          "location": {
+            "title": "City center",
+            "geo": {
+              "lat": 123,
+              "lng": 123,
+              "radius": 10
+            }
           },
           "title": "Event Completion",
           "description": "Saying goodbye to each other, exchanging contacts and sending everyone home to their cities"
