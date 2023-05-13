@@ -13,7 +13,7 @@ Here we will talk about how the event system works
   },
   "meta": {
     "min_age": 13,
-    "money_required": {
+    "money": {
       "fixed": false,
       "amount": 1000
     }
@@ -52,7 +52,7 @@ Event states:
 {
     "meta": {
         "min_age": 13,
-        "money_required": {
+        "money": {
             "required": true,
             "fixed": false,
             "amount": 1000
@@ -180,7 +180,7 @@ Example:
           },
           "meta": {
             "min_age": 13,
-            "money_required": {
+            "money": {
               "fixed": false,
               "amount": 1000
             }
