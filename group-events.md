@@ -105,7 +105,7 @@ Example:
   "events": [
     {
       "id": 1234,
-      "meta": {,
+      "meta": {
         "name": "A party for all furry lovers",
         "description": "A big party for all the members of our community ! We are waiting for everyone , even from other cities !",
         "icon": 4328373264134,
