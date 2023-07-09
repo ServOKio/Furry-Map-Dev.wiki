@@ -5,6 +5,7 @@ Here we will talk about how the event system works
 ## Event stages
 ```json
 {
+  "id": 1234,
   "type": 3,
   "stage": 0,
   "time": {
@@ -12,6 +13,10 @@ Here we will talk about how the event system works
     "end": "Fri Apr 14 2023 13:57:53 GMT+0300 (Москва, стандартное время)1"
   },
   "meta": {
+    "title": "A party for all furry lovers",
+    "description": "A big party for all the members of our community ! We are waiting for everyone , even from other cities !",
+    "icon": 4328373264134,
+    "banner": 891842386423,
     "min_age": 13,
     "money": {
       "fixed": false,
@@ -25,9 +30,7 @@ Here we will talk about how the event system works
       "lng": 123,
       "radius": 5
     }
-  },
-  "title": "Going to a cafe",
-  "description": "Maybe a trip to a local pizzeria - why not lol"
+  }
 }
 ```
 Event types
@@ -102,10 +105,16 @@ Example:
   "events": [
     {
       "id": 1234,
-      "name": "A party for all furry lovers",
-      "description": "A big party for all the members of our community ! We are waiting for everyone , even from other cities !",
-      "meta": {
-        "min_age": 13
+      "meta": {,
+        "name": "A party for all furry lovers",
+        "description": "A big party for all the members of our community ! We are waiting for everyone , even from other cities !",
+        "icon": 4328373264134,
+        "banner": 891842386423,
+        "min_age": 13,
+        "time": {
+          "start": "2023-04-14T10:57:53.476Z",
+          "end": "2023-04-14T23:59:53.476Z"
+        }
       },
       "stages": [
         {
