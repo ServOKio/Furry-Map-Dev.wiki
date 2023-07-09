@@ -1,4 +1,4 @@
-# Group events and stages
+# Event timeline
 Here we will talk about how the event system works
 
 
